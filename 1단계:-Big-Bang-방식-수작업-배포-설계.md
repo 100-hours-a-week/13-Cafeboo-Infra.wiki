@@ -2,7 +2,7 @@
 
 ### 수작업 배포 아키텍처 다이어그램
 
-<img width="544" alt="image" src="https://github.com/user-attachments/assets/a85a3988-6f71-464f-a739-2a96cf0bf878" />
+<img width="471" alt="image" src="https://github.com/user-attachments/assets/97379985-e74d-484b-9401-c1ab98c1524d" />
 
 ### 배포 절차 설명서
 
