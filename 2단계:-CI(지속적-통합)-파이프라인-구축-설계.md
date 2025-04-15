@@ -72,6 +72,18 @@
 
 ---
 
+🎯 테스트 성공/실패 기준
+성공 기준: ./gradlew test 명령이 0 exit code를 반환할 경우
+
+실패 기준: 단위 테스트 실패 또는 빌드 에러 발생 시, 워크플로우가 즉시 중단되며 PR에 ❌ 표시
+
+<pre><code>
+- name: Run Tests
+  run: ./gradlew test
+</code></pre>
+
+실패 시 Actions 탭에서 로그 확인 && Slack 알림 연동
+
 ### ✅ 설정 및 스크립트 명세
 
 #### 🔸 워크플로우 파일 위치
