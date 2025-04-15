@@ -51,12 +51,15 @@
 
 ##### - 자동 수행 단계
 
+
+
 1. 코드 Checkout  
 2. 의존성 설치 (e.g. Gradle, NPM 등)  
 3. 빌드 수행  
 4. 테스트 자동 실행  
 5. 빌드 결과 확인 및 PR 상태 반영  
 
+![ChatGPT Image 2025년 4월 15일 오후 02_37_36](https://github.com/user-attachments/assets/f477fdb3-dcac-4c2a-a1eb-df3416fce1b7)
 
 
 ##### - 파이프라인 구성 명세
