@@ -46,6 +46,9 @@
 
 ---
 
+<img width="345" alt="스크린샷 2025-04-15 오후 3 31 09" src="https://github.com/user-attachments/assets/061ed535-12cf-4e86-9964-15b51a271c97" />
+
+
 #### 🔸 자동 수행 단계
 
 1. GitHub Actions에서 코드 Checkout  
